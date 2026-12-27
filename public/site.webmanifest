@@ -1,0 +1,21 @@
+{
+  "name": "UniqDrop – Discover Something Unique",
+  "short_name": "UniqDrop",
+  "description": "UniqDrop is a trusted e-commerce platform in Bangladesh offering trending gadgets, smart accessories, and lifestyle essentials.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0160FD",
+  "icons": [
+    {
+      "src": "/favicon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/favicon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

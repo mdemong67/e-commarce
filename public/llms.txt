@@ -1,0 +1,18 @@
+# UniqDrop - Discover Something Unique
+
+> UniqDrop is Bangladesh's premier e-commerce platform offering trending gadgets, smart home tools, tech accessories, unique gifts, and lifestyle essentials with fast cash on delivery across Bangladesh.
+
+## Core Navigation & Sections
+
+- [Home Page](https://uniqdrop.shop/): Explore featured products, flash sales, trending items, and curated categories.
+- [Shop Catalog](https://uniqdrop.shop/shop): Browse our full catalog with category, price range, and search filtering.
+- [About Us](https://uniqdrop.shop/about): Learn about UniqDrop's store mission, verified quality promise, and customer assurance.
+- [Order Tracking](https://uniqdrop.shop/tracking): Track your order status using your Order ID or phone number.
+
+## Popular Product Categories
+
+- [Smart Gadgets](https://uniqdrop.shop/category/smart-gadgets): Trending smart watches, wireless earbuds, and smart home tools.
+- [Electronics & Audio](https://uniqdrop.shop/category/electronics-audio): High-fidelity Bluetooth speakers, power banks, desk lamps, and chargers.
+- [Mobile Accessories](https://uniqdrop.shop/category/mobile-accessories): Premium phone cases, fast chargers, cables, and MagSafe accessories.
+- [Home & Lifestyle](https://uniqdrop.shop/category/home-lifestyle): Creative home decor, ambient lighting, and daily utility gadgets.
+- [Kitchen Essentials](https://uniqdrop.shop/category/kitchen-essentials): Portable electric blenders, mini choppers, and smart kitchen tools.
