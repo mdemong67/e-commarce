@@ -8,38 +8,38 @@ import {
   validateBannerUpdateInput,
   validateBannerReorderInput,
   sanitizeImportedBanners,
-} from './src/utils/bannerValidation';
+} from '../src/utils/bannerValidation';
 import { validateBrandIdentityFields } from './src/utils/brandValidation';
 import {
   validateCategoryPayload,
   validateCategoryReorderPayload,
-} from './src/utils/categoryValidation';
+} from '../src/utils/categoryValidation';
 import {
   validateProductPayload,
   validateBrandPayload,
   validateAttributePayload,
   sanitizeProductForPublic,
   safeJsonLdStringify,
-} from './src/utils/catalogValidation';
+} from '../src/utils/catalogValidation';
 import { validateThemeColorFields, DEFAULT_THEME_COLORS, safeHexOrFallback } from './src/utils/themeValidation';
-import { validateTopbarSettings } from './src/utils/topbarValidation';
-import { validateSocialMediaLinks, sanitizeOptionalSocialUrl } from './src/utils/socialValidation';
-import { validateAndNormalizeLiveChat, sanitizeLiveChatForDisplay } from './src/utils/liveChatValidation';
-import { validateAboutPage, normalizeAboutPage, pickStoredAboutPage } from './src/utils/aboutPageValidation';
-import { validateLegalPolicies, sanitizeLegalPoliciesForRead } from './src/utils/legalPoliciesValidation';
+import { validateTopbarSettings } from '../src/utils/topbarValidation';
+import { validateSocialMediaLinks, sanitizeOptionalSocialUrl } from '../src/utils/socialValidation';
+import { validateAndNormalizeLiveChat, sanitizeLiveChatForDisplay } from '../src/utils/liveChatValidation';
+import { validateAboutPage, normalizeAboutPage, pickStoredAboutPage } from '../src/utils/aboutPageValidation';
+import { validateLegalPolicies, sanitizeLegalPoliciesForRead } from '../src/utils/legalPoliciesValidation';
 import {
   validateAndNormalizeWelcomePopup,
   sanitizeWelcomePopupForDisplay,
   isWelcomePopupScheduleActive,
-} from './src/utils/welcomePopupValidation';
+} from '../src/utils/welcomePopupValidation';
 import {
   computeDashboardSummary,
   type DashboardDatePreset,
-} from './src/utils/dashboardMetrics';
+} from '../src/utils/dashboardMetrics';
 import {
   computeReportsSummary,
   computeProductBuyers,
-} from './src/utils/reportsMetrics';
+} from '../src/utils/reportsMetrics';
 import {
   ORDER_MAX_BULK_DELETE,
   ORDER_MAX_NOTE_LENGTH,
@@ -58,7 +58,7 @@ import {
   sanitizeOrderShippingAddress,
   sanitizeSafeEmail,
   validateManualOrderPayload,
-} from './src/utils/orderValidation';
+} from '../src/utils/orderValidation';
 import path from 'path';
 import fs from 'fs';
 import dns from 'dns';
@@ -169,8 +169,8 @@ import {
   claimOrderCapiDispatchInSupabase,
   releaseOrderCapiDispatchClaimInSupabase,
   saveOrderTrackingMetaInSupabase,
-} from './src/lib/supabaseServer';
-import { generateSitemapXml } from './src/utils/sitemapGenerator';
+} from '../src/lib/supabaseServer';
+import { generateSitemapXml } from '../src/utils/sitemapGenerator';
 import {
   DEFAULT_ROLES,
   RbacModuleKey,
@@ -190,7 +190,7 @@ import {
   hasPermission,
   findEscalatedPermissions,
   slugifyRoleName,
-} from './src/utils/rbac';
+} from '../src/utils/rbac';
 import {
   validateAdvanceDeliverySettings,
   validateAdvancePaymentProof,
@@ -200,13 +200,13 @@ import {
   normalizeBdWalletNumber,
   MAX_ADVANCE_DELIVERY_AMOUNT,
   type AdvancePaymentMethod,
-} from './src/utils/advanceDeliveryValidation';
+} from '../src/utils/advanceDeliveryValidation';
 import {
   normalizePaymentWalletNumber,
   validateManualWalletProof,
   sanitizePaymentInstruction,
   validateEffectivePaymentSettings,
-} from './src/utils/paymentValidation';
+} from '../src/utils/paymentValidation';
 import {
   ALLOWED_COURIER_NAMES,
   COURIER_DEFAULT_URLS,
@@ -218,12 +218,12 @@ import {
   normalizeCourierProviderKey,
   sanitizeCourierText,
   type CourierProviderKey,
-} from './src/utils/courierValidation';
+} from '../src/utils/courierValidation';
 import {
   validateFlashSaleSettings,
   validateFlashSalesArray,
   safeFlashSaleGradientOrFallback,
-} from './src/utils/flashSaleValidation';
+} from '../src/utils/flashSaleValidation';
 import { createServer as createViteServer } from 'vite';
 import {
   validateAndFormatBdPhone,
@@ -233,7 +233,7 @@ import {
   encryptSensitiveGcm,
   decryptSensitiveGcm,
   maskKey as maskSmsKey,
-} from './src/services/smsService';
+} from '../src/services/smsService';
 import {
   validateMarketingSettingsPayload,
   isAnyEmailProviderActive,
@@ -244,13 +244,13 @@ import {
   getDhakaDateKey,
   getDhakaDayStartIso,
   sanitizeExtraSmsParams,
-} from './src/utils/marketingValidation';
+} from '../src/utils/marketingValidation';
 import {
   validateCouponInput,
   buildPublicCouponDto,
   parseCouponBoundaryDate,
   sanitizeCouponTargetIds,
-} from './src/utils/couponValidation';
+} from '../src/utils/couponValidation';
 import {
   initialProducts,
   initialCategories,
@@ -259,7 +259,7 @@ import {
   initialCustomers,
   initialSettings,
   initialCustomerReviewImages,
-} from './src/data/initialData';
+} from '../src/data/initialData';
 import {
   EMAIL_TEMPLATE_DEFINITIONS,
   compileTemplateText,
@@ -267,31 +267,31 @@ import {
   DEFAULT_EMAIL_BRANDING,
   EMAIL_FONT_STACK,
   buildResponsiveHtmlEmail,
-} from './src/data/emailTemplateDefaults';
+} from '../src/data/emailTemplateDefaults';
 import {
   isCodPaymentMethod,
   resolvePaymentStatusOnOrderStatusChange,
-} from './src/utils/orderStatus';
-import { hasVariantLevelStock, isProductOutOfStock } from './src/utils/productStock';
+} from '../src/utils/orderStatus';
+import { hasVariantLevelStock, isProductOutOfStock } from '../src/utils/productStock';
 import {
   validateExpenseCreateInput,
   validateExpenseUpdateInput,
   sanitizeImportedExpenses,
   compareExpensesByDateDesc,
-} from './src/utils/expenseValidation';
+} from '../src/utils/expenseValidation';
 import {
   ABANDONED_MAX_STORED_RECORDS,
   validateAbandonedCaptureInput,
   validateAbandonedUpdateInput,
   sanitizeImportedAbandonedCheckouts,
   compareAbandonedByDateDesc,
-} from './src/utils/abandonedCheckoutValidation';
+} from '../src/utils/abandonedCheckoutValidation';
 import {
   resolveShippingZone,
   sortShippingZones,
   validateShippingZonePayload,
   sanitizeImportedShippingZones,
-} from './src/utils/shippingZoneValidation';
+} from '../src/utils/shippingZoneValidation';
 import {
   META_PIXEL_ID_REGEX,
   GA_MEASUREMENT_ID_REGEX,
@@ -305,7 +305,7 @@ import {
   sanitizeMetaBrowserId,
   sanitizeEventSourceUrl,
   stripInvalidXmlChars,
-} from './src/utils/trackingValidation';
+} from '../src/utils/trackingValidation';
 import {
   DEFAULT_REVIEW_SETTINGS,
   containsBannedWord,
@@ -321,14 +321,14 @@ import {
   reorderCustomerReviewListByTargetOrder,
   sanitizeImportedReviews,
   sanitizeImportedCustomerReviews,
-} from './src/utils/reviewValidation';
+} from '../src/utils/reviewValidation';
 import {
   isValidContactEmail,
   validateContactSubmission,
   validateContactMessagePatch,
   sanitizeImportedContactMessages,
   sortContactMessagesDesc,
-} from './src/utils/contactMessageValidation';
+} from '../src/utils/contactMessageValidation';
 import {
   CUSTOMER_PASSWORD_MAX_LEN,
   BLOCKED_REASON_MAX_LEN,
@@ -340,7 +340,7 @@ import {
   validateCustomerUpdatePayload,
   sanitizeImportedCustomers,
   sanitizeImportedBlockedCustomers,
-} from './src/utils/customerValidation';
+} from '../src/utils/customerValidation';
 import {
   Product,
   ProductVariant,
@@ -388,7 +388,7 @@ import {
   DEFAULT_LIVE_CHAT_SETTINGS,
   WelcomePopupSettings,
   DEFAULT_WELCOME_POPUP_SETTINGS,
-} from './src/types';
+} from '../src/types';
 import {
   DEFAULT_GUARD_SETTINGS,
   GENERIC_BLOCKED_MESSAGE,
@@ -400,7 +400,7 @@ import {
   isBlockablePublicIp,
   detectFakeBdNumber,
   evaluateFraudGuard,
-} from './src/services/fraudGuardService';
+} from '../src/services/fraudGuardService';
 
 const app = express();
 // Trust all loopback, link-local, and RFC1918 private proxy hops (e.g., Render multi-hop 10.x.x.x LBs) without trusting public XFF spoofing
