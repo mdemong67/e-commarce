@@ -2,14 +2,14 @@ import dotenv from 'dotenv';
 dotenv.config();
 import express from 'express';
 import compression from 'compression';
-import { uploadBase64, validateMediaDataUrl } from './src/utils/cloudinary';
+import { uploadBase64, validateMediaDataUrl } from '../src/utils/cloudinary';
 import {
   validateBannerCreateInput,
   validateBannerUpdateInput,
   validateBannerReorderInput,
   sanitizeImportedBanners,
 } from '../src/utils/bannerValidation';
-import { validateBrandIdentityFields } from './src/utils/brandValidation';
+import { validateBrandIdentityFields } from '../src/utils/brandValidation';
 import {
   validateCategoryPayload,
   validateCategoryReorderPayload,
@@ -21,7 +21,7 @@ import {
   sanitizeProductForPublic,
   safeJsonLdStringify,
 } from '../src/utils/catalogValidation';
-import { validateThemeColorFields, DEFAULT_THEME_COLORS, safeHexOrFallback } from './src/utils/themeValidation';
+import { validateThemeColorFields, DEFAULT_THEME_COLORS, safeHexOrFallback } from '../src/utils/themeValidation';
 import { validateTopbarSettings } from '../src/utils/topbarValidation';
 import { validateSocialMediaLinks, sanitizeOptionalSocialUrl } from '../src/utils/socialValidation';
 import { validateAndNormalizeLiveChat, sanitizeLiveChatForDisplay } from '../src/utils/liveChatValidation';
